@@ -20,3 +20,11 @@ hay que tener el USE flag *xetex* activado par texlive. Si se quiere instalar el
 
   ``sudo emerge -av texstudio``
 
+### Arch Linux
+En Arch Linux se deben instalar los paquetes `git` y `texlive-most`
+
+ ``sudo pacman -S git texlive-most``
+
+Para instalar el editor texstudio
+
+ ``sudo pacman -S texstudio``
