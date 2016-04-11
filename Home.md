@@ -1,0 +1,14 @@
+El objetivo de este proyecto es tener libros y documentos útiles para el aprendizaje autodidacta. 
+Los documentos son escrito de forma colaborativa por la comunidad y una vez revisados son indexados en este repositorio (en la rama master).
+Esta wiki cubrira los aspectos organizativos del proyecto.
+
+A continuación se encuentran los pasos a seguir para quien tenga ganas de colaborar. 
+
+1. Requerimientos previo
+2. Creación y estructura del documento
+3. Indexación del documento
+
+También es importante tener en cuenta los criterios por los cuales se filtran los documentos para intentar mantener un mínimo de calidad y la lista de documentos en proceso para evitar duplicar el trabajo y poder colaborar en caso de que alguien más este escribiendo sobre el tema del que uno quería hablar.
+
+Para sugerencias, dudas o lo que sea se nos puede contactar en el canal **#fennix** de **irc.freenode.net** (tener un poco de paciencia).
+
