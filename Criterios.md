@@ -11,4 +11,3 @@ Los criterios que servirán para evaluar y filtrar los documentos serán los sig
 * Debe compilar usando **xelatex**.
 * Usar la plantilla del repositorio https://github.com/HackXCrack/fennix_plantilla
 * En *src/examples* deben estar los ejemplos usados en el libro para que el lector pueda reproducirlos 
-* Los pull request deben hacerse a la rama develop
