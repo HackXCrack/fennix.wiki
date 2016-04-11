@@ -11,12 +11,12 @@ si se quiere instalar el IDE recomendado se puede hacer
 
   ``sudo apt-get install texstudio``
 
-## Funtoo
-En funtoo se puede hacer
+## Funtoo/Gentoo
+En funtoo o gentoo se puede hacer, aunque en funtoo, git debería venir instalado por defecto y no sería necesario reinstalarlo. 
 
- ``sudo emerge -av texlive``
+ ``sudo emerge -av texlive git``
 
-hay que tener el USE flag *xetex* activado. Si se quiere instalar el IDE recomendado se puede hacer
+hay que tener el USE flag *xetex* activado par texlive. Si se quiere instalar el IDE recomendado se puede hacer
 
   ``sudo emerge -av texstudio``
 
