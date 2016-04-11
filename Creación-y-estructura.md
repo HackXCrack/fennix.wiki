@@ -12,3 +12,5 @@ Y incrementara cuando haya alguna corrección (por ejemplo ortográficas, de for
 X incrementara cuando haya un cambio en los ejemplos y/o se añada o borre contenido.
 
 Los documentos no serán indexados hasta que no alcancen la versión 1.0. Antes de la 1.0 será *alpha*. Cuando se alcance la 1.0 se entiende que el libro ya tiene todos los capítulos completos.
+La versión estará especificada en el archivo latex junto a la fecha, por ejemplo ``\date{2015-09-03 -- v1.5}``
+
