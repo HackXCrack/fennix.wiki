@@ -7,6 +7,6 @@ Los criterios que servirán para evaluar y filtrar los documentos serán los sig
 * Explicitar que abarcara el texto y que no.
 * Argumentar, no dar nada (que tenga que abarcar el texto) per se.
 * Organizar los documentos en varios archivos latex para facilitar el trabajo a los demás a la hora de editar
-* Debe compilar usando **xelatex**
+* Debe compilar usando **xelatex**. Por ejemplo un fichero por capítulo y uno para el portada+índice 
 * Usar la plantilla del repositorio https://github.com/HackXCrack/fennix_plantilla
 * En *src/examples* deben estar los ejemplos usados en el libro para que el lector pueda reproducirlos 
