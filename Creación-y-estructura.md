@@ -5,7 +5,7 @@ En caso positivo se debe hacer un fork de ese repositorio, escribir o mejorar el
 En caso negativo se deberá crear un repositorio para el documento, editar la [lista de documentos en proceso](https://github.com/HackXCrack/fennix/wiki/Lista-documentos) y añadir este nuevo repositorio junto al tema del que trata. Luego se deberá crear la portada y el índice. Este índice debe hacerse antes que nada para que el trabajo sea más fácil de distribuir, por ejemplo cada persona podría escribir un capítulo distinto.
 Estos documentos tex deberán estar dentro de una carpeta llamada *src*, en *src/ejemplos/* deberán estar todos los ejemplos para que el usuario pueda reproducirlos. En la raíz del repositorio debe estar el PDF (compilado con xelatex). En *src* también se debería añadir como submodulo el repositorio de la plantilla (https://github.com/HackXCrack/fennix_plantilla ). 
 
-Para cada nueva versión se deberá poner un tag.
+Para cada incremento de X se deberá poner un tag.
 
 Las versiones serán X.Y:  
 Y incrementara cuando haya alguna corrección (por ejemplo ortográficas, de formato, etc).
