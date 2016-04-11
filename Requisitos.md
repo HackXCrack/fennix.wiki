@@ -2,7 +2,7 @@ Para poder trabajar se necesitan dos requisitos básicos, **git** y **XeLaTeX** 
 
 Adicionalmente podemos usar **texstudio** como IDE.
 
-## Debian
+## Debian/Ubuntu
 En debian debería bastar con hacer 
 
  ``sudo apt-get install git texlive-full``
