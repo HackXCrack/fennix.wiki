@@ -1,7 +1,7 @@
 Los criterios que servirán para evaluar y filtrar los documentos serán los siguientes:
 
 * La ortografía debe ser mínimamente cuidada (al menos pasarle el corrector).
-* Evitar el uso de emoticones
+* Evitar el uso de emoticonos
 * Incluir referencias cuando se hace referencia a otros libros.
 * Explicación sencilla y clara.
 * Explicitar que abarcara el texto y que no.
