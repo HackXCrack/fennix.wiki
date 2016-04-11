@@ -5,7 +5,7 @@ Esta wiki cubrira los aspectos organizativos del proyecto.
 A continuación se encuentran los pasos a seguir para quien tenga ganas de colaborar. 
 
 1. [Requisitos previos](https://github.com/HackXCrack/fennix/wiki/Requisitos) 
-2. Creación y estructura del documento
+2. [Creación y estructura del documento](https://github.com/HackXCrack/fennix/wiki/Criterios)
 3. Compilación y revisión
 4. Indexación del documento
 
